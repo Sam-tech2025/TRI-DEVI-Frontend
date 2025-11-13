@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/ThemeProvider/ThemeProvider";
+import GlobalLineSpark from "@/components/ui/animation/GlobalLineSpark";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,6 +30,12 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} min-h-screen`}
       >
         <ThemeProvider>
+          <GlobalLineSpark
+            enabled={true}
+            lineCount={10}
+            colors={['#ffffffff', '#ffffffff', '#ffffffff']}
+          />
+
           {children}
         </ThemeProvider>
       </body>

@@ -3,11 +3,12 @@
 import { useTheme } from "@/ThemeProvider/ThemeProvider";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import SimpleShuffleLogo from "./ui/animation/SimpleShuffleLogo";
 
 const themes = [
-    { id: "laxmi", label: "Laxmi 💰", color: "text-yellow-400" },
-    { id: "saraswati", label: "Saraswati 📚", color: "text-gray-300" },
-    { id: "kali", label: "Kali ⚔️", color: "text-blue-400" },
+    { id: "laxmi", label: "LAX 💰", color: "text-yellow-400" },
+    { id: "saraswati", label: "SAR 📚", color: "text-gray-300" },
+    { id: "kali", label: "KAL ⚔️", color: "text-blue-400" },
 ];
 
 export default function Navbar() {
@@ -16,11 +17,12 @@ export default function Navbar() {
     return (
         <nav className="flex justify-between items-center px-8 py-4 bg-transparent backdrop-blur-md z-50">
             <Link href={"/home"} >
-                <h1 className="text-2xl font-bold tracking-wide">
+                {/* <h1 className="text-2xl font-bold tracking-wide">
                     <span className="text-foreground hero-title">
                         TRI DEVI
                     </span>
-                </h1>
+                </h1> */}
+                <SimpleShuffleLogo />
             </Link>
             <div className="flex gap-3">
                 {themes.map((t) => (
