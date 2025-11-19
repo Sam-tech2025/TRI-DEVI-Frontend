@@ -1,3 +1,6 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"); */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quintessential&display=swap');
+
 @import "tailwindcss";
 
 @theme {
@@ -87,6 +90,8 @@ body {
   transition:
     background 0.5s ease,
     color 0.5s ease;
+  /* font-family: Outfit, Helvetica, sans-serif; */
+  font-family: "Cormorant Garamond", serif;
 }
 
 .hero-title {

@@ -210,6 +210,9 @@ export default function LaxmiSection() {
                     className="absolute bottom-32 right-32 w-96 h-96 bg-pink-500/10 rounded-full blur-3xl"
                 />
             </div>
+
+            <div className="absolute bottom-0 inset-x-0 h-40 bg-gradient-to-t from-white via-white/60 to-transparent pointer-events-none mt-28" />
+
         </section>
     );
 }

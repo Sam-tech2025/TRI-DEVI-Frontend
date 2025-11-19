@@ -23,6 +23,27 @@ const MaSaraswatiSection = () => {
             />
 
 
+            <div className="absolute inset-0">
+                {/* Animated Grid Pattern */}
+                <div className="absolute inset-0 opacity-20">
+                    <div className="w-full h-full bg-[linear-gradient(rgba(0,245,255,0.3)_1px,transparent_1px),linear-gradient(90deg,rgba(255,0,255,0.3)_1px,transparent_1px)] bg-[size:60px_60px]" />
+                </div>
+
+                {/* Color Waves */}
+                <motion.div
+                    animate={{
+                        background: [
+                            "radial-gradient(circle at 20% 50%, rgba(0, 245, 255, 0.15) 0%, transparent 50%)",
+                            "radial-gradient(circle at 50% 20%, rgba(255, 0, 255, 0.15) 0%, transparent 50%)",
+                            "radial-gradient(circle at 80% 80%, rgba(0, 255, 224, 0.15) 0%, transparent 50%)",
+                            "radial-gradient(circle at 20% 50%, rgba(0, 245, 255, 0.15) 0%, transparent 50%)"
+                        ]
+                    }}
+                    transition={{ duration: 8, repeat: Infinity }}
+                    className="absolute inset-0"
+                />
+            </div>
+
 
             {/* Subtle Grid Pattern */}
             <div className="absolute inset-0 z-1">
